@@ -1,4 +1,4 @@
-# DbObject and # DbObjcetSD are abstract classes that we use for identifying mongodb collection.
+# DbObject and # DbObjcetSD ### are abstract classes that we use for identifying mongodb collection.
 
 Classes which represent a collection in mongodb shall inherit DbObject or DbObjectSD.
 
